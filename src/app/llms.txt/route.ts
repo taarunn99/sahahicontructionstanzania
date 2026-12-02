@@ -82,6 +82,7 @@ export function GET() {
     `- [Projects](${base}/projects): sites and contractors in Tanzania supplied by Sahihi, with the products supplied to each`,
     `- [About](${base}/about): the company, its mission and its training initiatives`,
     `- [Contact](${base}/contact): quotation requests by WhatsApp, phone, email or form`,
+    `- [Careers](${base}/careers): open positions (sales engineers based in Tanzania) and the application form; Sahihi never charges an applicant a fee`,
     "",
   ];
 

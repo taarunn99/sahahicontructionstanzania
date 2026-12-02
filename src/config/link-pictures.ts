@@ -16,6 +16,7 @@ const PICTURES: Record<string, string> = {
   "/products": heroPhotos.home.src,
   "/mapei": heroPhotos.mapei.src,
   "/about": companyPhotos.supply.src,
+  "/careers": companyPhotos.training.src,
   "/projects": "/images/projects/tanzanite-bridge.webp",
   [SPORTS_PATH]: solutionPhotos["sports-flooring"].src,
   "/solutions/waterproofing": solutionPhotos.waterproofing.src,

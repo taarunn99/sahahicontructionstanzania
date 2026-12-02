@@ -95,6 +95,10 @@ const nextConfig: NextConfig = {
     // Inline the (single, Tailwind v4) stylesheet - removes both
     // render-blocking CSS requests (Lighthouse 2026-08-20).
     inlineCss: true,
+    // The careers form posts a CV (3 MB cap in src/app/careers/actions.ts)
+    // through a server action; the default limit is 1 MB and Vercel's
+    // request limit 4.5 MB.
+    serverActions: { bodySizeLimit: "4mb" },
   },
   // Don't advertise the framework in response headers.
   poweredByHeader: false,

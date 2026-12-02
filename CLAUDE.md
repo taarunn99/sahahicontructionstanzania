@@ -313,6 +313,17 @@ X-Calibur. A catalogue site in the gcbuae.com design system.
   no logo, no label, no text; `OYH_ILLUSTRATED`, "Illustration" tag, IMAGE-PROVENANCE 3x)
   and a 3D model of it. The six products with no data sheet get no page (owner: "no hope
   they are coming").
+- 2026-12-02, the careers page: `/careers` (owner: "job vacancy in sahihi web site -
+  looking for sales engineers based in Tanzania, 5 yrs experience in Building materials").
+  Vacancies in `src/config/careers.ts` (one: Sales Engineer; the two requirements are the
+  owner's words, the "It helps if" list is trade norms, no pay stated; OPEN-QUESTIONS Q25),
+  a JobPosting schema per vacancy, the application form
+  (`src/components/sections/careers/application-form.tsx`, `src/app/careers/actions.ts`:
+  CV as PDF or Word up to 3 MB, emailed as an attachment to `contactRecipient` through
+  the contact form's Resend chain; `serverActions.bodySizeLimit` 4 MB). Reached from a
+  band on `/contact` and the footer ("Careers" / "Ajira"), never the bar. Where to post
+  the vacancy (free channels first, owner: "it should be free like linkedin") is in
+  `docs/research/recruiting-channels-tanzania.md`.
 - Eighth round, 2026-11-11:
   - **Flash sale** on the home page: blinking tab, ticker, countdown, the comic "SALE!"
     burst (`flash-sale.tsx`, `offer-band.tsx`), and the **sale page** `/sale`

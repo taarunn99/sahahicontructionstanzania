@@ -427,3 +427,30 @@ and a list of what is still missing. Built: 53 product pages (`src/config/oyh-ra
   on the six missing data sheets: "let it be, I've asked but no hope they are coming, so no
   pages for them". CLOSED for the six; a real OYH picture of any of the 16 still replaces
   its illustration when it comes.
+
+### Q25. The careers page (raised 2026-12-02)
+
+Owner, by WhatsApp: "We need to put job vacancy in sahihi web site - looking for sales
+engineers based in Tanzania. 5 yrs experience in Building materials." Built as `/careers`
+(reached from `/contact` and the footer), vacancies in `src/config/careers.ts`, the form
+emails the CV to the contact address. The two requirements are the owner's words; the
+rest of the advert is Claude's wording of the job as the site describes the company. Open:
+
+- **Closing date**: none given; the page says "open until filled" (`closes: null`). Set a
+  date if one is wanted (Google's JobPosting `validThrough` follows).
+- **"It helps if" list** (product experience, a technical qualification, English and
+  Swahili, a driving licence): trade norms, not the owner's conditions. Strike or promote
+  any of them.
+- **Pay**: nothing is stated, by the no-prices rule applied to salaries. Say if a band or
+  "commission" wording should appear.
+- **Who receives applications**: `siteConfig.contactRecipient` (info@sahihicc.com), as
+  the owner asked ("whatever email the Contact Us goes to"). A separate address needs
+  one line in `src/app/careers/actions.ts`.
+- **Data protection**: the consent line promises deletion "six months after the position
+  closes" (the Personal Data Protection Act 2022 wants a stated retention period); confirm
+  or change the period, and note that the Act requires the company to be registered with
+  the PDPC before collecting personal data (research note 04). A compliance matter for the
+  owner, not a site change.
+- **Resend attachments**: the CV travels as an attachment on the Resend leg; the keyless
+  FormSubmit fallback cannot carry a file, so on that leg the applicant is told to email
+  it. Confirm a test application arrives with its CV after the deploy.

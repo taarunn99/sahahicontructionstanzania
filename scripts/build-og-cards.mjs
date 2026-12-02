@@ -223,6 +223,7 @@ function pictureFor(route) {
   if (route === "/") pick = photo("hero/home");
   else if (route === "/about") pick = photo("company/supply");
   else if (route === "/contact") pick = photo("contact/kilimanjaro-moon");
+  else if (route === "/careers") pick = photo("company/training");
   else if (route === "/products") pick = photo("materials/adhesive-ridges");
   else if (route === "/projects") pick = photo("projects/tanzanite-bridge");
   else if (route === "/solutions/waterproofing") pick = photo("solutions/swimming-pool");

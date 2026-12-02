@@ -259,6 +259,8 @@ export const chromeNav: ChromeNav = {
   footerPages: [
     { label: "Journal", swLabel: "Jarida", href: "/blog" },
     { label: "Quote list", swLabel: "Orodha ya nukuu", href: "/quote" },
+    // Owner, 2026-12-02: vacancies, under Contact and here; never in the bar.
+    { label: "Careers", swLabel: "Ajira", href: "/careers" },
   ],
 };
 
@@ -268,6 +270,13 @@ export const chromeNav: ChromeNav = {
  * search box opens, so it costs nothing on pages where nobody searches.
  */
 export const searchIndex: SearchEntry[] = [
+  searchEntry(
+    "Careers at Sahihi",
+    "Open positions and the application form",
+    "/careers",
+    "Pages",
+    "jobs vacancy vacancies sales engineer ajira nafasi za kazi",
+  ),
   searchEntry(
     "Mapei in Tanzania",
     "Authorized distributor: the Mapei hub",

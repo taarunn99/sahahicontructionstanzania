@@ -7,6 +7,7 @@ import { Moonrise } from "@/components/sections/moonrise";
 import { JsonLd } from "@/components/seo/json-ld";
 import { Breadcrumb, breadcrumbJsonLd } from "@/components/ui/breadcrumb";
 import { Container } from "@/components/ui/container";
+import { FlowButton } from "@/components/ui/flow-button";
 import { coreRow } from "@/config/seo/core";
 import { siteConfig, whatsappLink } from "@/config/site";
 
@@ -150,6 +151,29 @@ export default function ContactPage() {
               </address>
             </div>
             <ContactForm />
+          </div>
+        </Container>
+      </section>
+      {/* Owner, 2026-12-02: the vacancy page sits under Contact. */}
+      <section className="border-deep/15 border-t py-16 sm:py-20">
+        <Container>
+          <div className="grid gap-8 lg:grid-cols-[1fr_1.618fr] lg:items-end">
+            <div>
+              <p className="label-sh text-muted">Careers</p>
+              <h2 className="font-display text-phi-3 mt-5 tracking-tight">
+                We are hiring.
+              </h2>
+            </div>
+            <div>
+              <p className="text-muted max-w-xl leading-relaxed">
+                Sales engineers based in Tanzania, with five years of selling
+                building materials. The role, what we need and the application
+                form are on one page.
+              </p>
+              <div className="mt-6">
+                <FlowButton href="/careers">Open positions</FlowButton>
+              </div>
+            </div>
           </div>
         </Container>
       </section>

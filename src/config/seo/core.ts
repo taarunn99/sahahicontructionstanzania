@@ -21,6 +21,7 @@ export const CORE_ROUTES = [
   "/",
   "/about",
   "/contact",
+  "/careers",
   "/products",
   "/projects",
   "/sale",
@@ -37,6 +38,16 @@ export type CoreRoute = (typeof CORE_ROUTES)[number];
 export type CoreSeoRow = SeoRow & { titleOverride: string };
 
 export const coreSeo: Partial<Record<CoreRoute, CoreSeoRow>> = {
+  "/careers": {
+    // Owner, 2026-12-02: the vacancy page, reached from /contact and the
+    // footer (never the bar). Vacancies in src/config/careers.ts; the
+    // description names the one open today and is rewritten with it.
+    query: "sales engineer jobs Tanzania",
+    titleOverride: "Sales Engineer Jobs in Tanzania - Careers at Sahihi",
+    description:
+      "Sahihi Construction Chemicals, Dar es Salaam, is hiring sales engineers based in Tanzania with five years in building materials. Apply with your CV.",
+    stock: "enquire",
+  },
   "/quote": {
     // The planned /price-list row (SEO-STRATEGY 5.1) moved here on
     // 2026-11-14: price intent is answered by the quote list, honestly
